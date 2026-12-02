@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.100.62](https://github.com/brave/brave-browser/releases/tag/v1.100.62)
+
+ - Upgraded Chromium to 158.0.8127.108. ([#62371](https://github.com/brave/brave-browser/issues/62371)) ([Changelog for 158.0.8127.108](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.92..158.0.8127.108?pretty=fuller&n=1000))
+
 ## [1.100.59](https://github.com/brave/brave-browser/releases/tag/v1.100.59)
 
  - Fixed incorrect formatting on brave://settings/origin. ([#61987](https://github.com/brave/brave-browser/issues/61987))
