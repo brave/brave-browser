@@ -6,10 +6,10 @@
 - Added support for upstream HTTPS upgrades. ([#58838](https://github.com/brave/brave-browser/issues/58838))
 - Added support for Leo to suggest the user's next prompt. ([#59650](https://github.com/brave/brave-browser/issues/59650))
 - Added support for user-choice tooling in Leo conversation follow-ups. ([#59649](https://github.com/brave/brave-browser/issues/59649))
-- Updated Top Sites and Favorites on New Tab Page to match other platforms. ([#58980](https://github.com/brave/brave-browser/issues/58980))
+- Updated Top Sites and Favorites on the New Tab Page to match other platforms. ([#58980](https://github.com/brave/brave-browser/issues/58980))
 - Updated manual Shred to close tabs in all windows. ([#59918](https://github.com/brave/brave-browser/issues/59918))
 - Updated the dismiss button copy to "Got it" in the "Add to Dock" explainer when launched from Settings. ([#59732](https://github.com/brave/brave-browser/issues/59732))
-- Fixed crash when prompt(), alert(), or confirm() was called from an opaque origin. ([#60189](https://github.com/brave/brave-browser/issues/60189))
+- Fixed a crash when prompt(), alert(), or confirm() was called from an opaque origin. ([#60189](https://github.com/brave/brave-browser/issues/60189))
 - Fixed page translation being triggered by the OS language instead of the app language setting. ([#59642](https://github.com/brave/brave-browser/issues/59642))
 - Upgraded Chromium to 157.0.8103.79. ([#61746](https://github.com/brave/brave-browser/issues/61746))([Changelog for 157.0.8103.79](https://chromium.googlesource.com/chromium/src/+log/156.0.8078.80..157.0.8103.79?pretty=fuller&n=10000))
 
