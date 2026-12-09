@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.101.63](https://github.com/brave/brave-browser/releases/tag/v1.101.63)
+
+ - Added an "Open new tabs in" setting for Containers under brave://settings/braveContent. ([#61651](https://github.com/brave/brave-browser/issues/61651))
+ - [Security] Extended support to remove the HTTP origin header for cross-origin requests from an ".onion" origin as reported on HackerOne by miauuu. ([#59913](https://github.com/brave/brave-browser/issues/59913))
+ - [Security] Removed "Only resolve .onion addresses in Tor Windows" setting from brave://settings/privacy. ([#60215](https://github.com/brave/brave-browser/issues/60215))
+ - [Security] Added a warning in Brave Wallet when a site requests approval to manage all NFTs ("setApprovalForAll") in a collection. ([#24268](https://github.com/brave/brave-browser/issues/24268))
+ - [Security] Fixed an issue in Leo where shared conversations could include content from attached tabs that hadn't been sent yet as reported on HackerOne by givmeinj. ([#61846](https://github.com/brave/brave-browser/issues/61846))
+ - Improved privacy by proxying requests for search engine icons. ([#59585](https://github.com/brave/brave-browser/issues/59585))
+ - Improved "Focus Mode" by persisting selection across new windows and browser restart. ([#57679](https://github.com/brave/brave-browser/issues/57679))
+ - Updated the tab page design for Private and Tor windows. ([#37595](https://github.com/brave/brave-browser/issues/37595))
+ - Fixed an issue where tracking parameters weren't removed from URLs when a site's service worker handled the navigation. ([#23742](https://github.com/brave/brave-browser/issues/23742))
+ - Fixed display of text annotation popup buttons in the PDF viewer. ([#61956](https://github.com/brave/brave-browser/issues/61956))
+ - Fixed an issue where the Chrome Enterprise release notes entry appeared in the app menu when admin policies were set on Linux. ([#60324](https://github.com/brave/brave-browser/issues/60324))
+ - Upgraded Chromium to 159.0.8154.59. ([#62427](https://github.com/brave/brave-browser/issues/62427)) ([Changelog for 159.0.8154.59](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.108..159.0.8154.59?pretty=fuller&n=1000))
+
 ## [1.100.62](https://github.com/brave/brave-browser/releases/tag/v1.100.62)
 
  - Upgraded Chromium to 158.0.8127.108. ([#62371](https://github.com/brave/brave-browser/issues/62371)) ([Changelog for 158.0.8127.108](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.92..158.0.8127.108?pretty=fuller&n=1000))
