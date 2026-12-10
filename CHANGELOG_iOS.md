@@ -7,7 +7,20 @@
  - Improved the "Report a broken site" panel height to see the full page. ([#59891](https://github.com/brave/brave-browser/issues/59891))
  - Fixed New Tab button/icon being misaligned on the bottom toolbar. ([#62209](https://github.com/brave/brave-browser/issues/62209))
  - Fixed grouped content blocker lists not being recompiled immediately. ([#60185](https://github.com/brave/brave-browser/issues/60185))
- - Upgraded Chromium to 158.0.8127.92. ([#60306](https://github.com/brave/brave-browser/issues/62129))([Changelog for 158.0.8127.92](https://chromium.googlesource.com/chromium/src/+log/157.0.8103.79...158.0.8127.92?pretty=fuller&n=10000))
+ - Upgraded Chromium to 158.0.8127.92. ([#62192](https://github.com/brave/brave-browser/issues/62129))([Changelog for 158.0.8127.92](https://chromium.googlesource.com/chromium/src/+log/157.0.8103.79..158.0.8127.92?pretty=fuller&n=10000))
+
+## [1.99.58](https://github.com/brave/brave-browser/releases/tag/v1.99.58)
+
+ - Added QuickView tab support. ([#53565](https://github.com/brave/brave-browser/issues/53565))
+ - Added support for Chromium's upstream HTTPS upgrades. ([#58838](https://github.com/brave/brave-browser/issues/58838))
+ - Added support for Leo to suggest the user's next prompt. ([#59650](https://github.com/brave/brave-browser/issues/59650))
+ - Added support for user-choice tooling in Leo conversation follow-ups. ([#59649](https://github.com/brave/brave-browser/issues/59649))
+ - Updated Top Sites and Favorites on the New Tab Page to match Desktop and Android platforms. ([#58980](https://github.com/brave/brave-browser/issues/58980))
+ - Updated manual Shred to close tabs in all windows. ([#59918](https://github.com/brave/brave-browser/issues/59918))
+ - Updated the dismiss button copy to "Got it" in the "Add to Dock" explainer when launched from "Settings". ([#59732](https://github.com/brave/brave-browser/issues/59732))
+ - Fixed a crash when prompt(), alert(), or confirm() was called from an opaque origin. ([#60189](https://github.com/brave/brave-browser/issues/60189))
+ - Fixed page translation being triggered by the OS language instead of the app language setting. ([#59642](https://github.com/brave/brave-browser/issues/59642))
+ - Upgraded Chromium to 157.0.8103.79. ([#61746](https://github.com/brave/brave-browser/issues/61746))([Changelog for 157.0.8103.79](https://chromium.googlesource.com/chromium/src/+log/156.0.8078.80..157.0.8103.79?pretty=fuller&n=10000))
 
 ## [1.98.64](https://github.com/brave/brave-browser/releases/tag/v1.98.64)
 
