@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.100.61](https://github.com/brave/brave-browser/releases/tag/v1.100.61)
+
+ - [Security] Sanitized Reader Mode language parameters as reported on HackerOne by miauuu. ([#60004](https://github.com/brave/brave-browser/issues/60004))
+ - Updated AI Chat models. ([#59884](https://github.com/brave/brave-browser/issues/59884))
+ - Improved the "Report a broken site" panel height to see the full page. ([#59891](https://github.com/brave/brave-browser/issues/59891))
+ - Fixed New Tab button/icon being misaligned on the bottom toolbar. ([#62209](https://github.com/brave/brave-browser/issues/62209))
+ - Fixed grouped content blocker lists not being recompiled immediately. ([#60185](https://github.com/brave/brave-browser/issues/60185))
+ - Upgraded Chromium to 158.0.8127.92. ([#62129](https://github.com/brave/brave-browser/issues/62129))([Changelog for 158.0.8127.92](https://chromium.googlesource.com/chromium/src/+log/157.0.8103.79..158.0.8127.92?pretty=fuller&n=10000))
+
 ## [1.99.58](https://github.com/brave/brave-browser/releases/tag/v1.99.58)
 
  - Added QuickView tab support. ([#53565](https://github.com/brave/brave-browser/issues/53565))
