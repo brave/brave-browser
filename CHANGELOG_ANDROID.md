@@ -1,5 +1,21 @@
 # Changelog
 
+# [1.101.63](https://github.com/brave/brave-browser/releases/tag/v1.101.63)
+
+ - Added customization screen to onboarding flow. ([#60341](https://github.com/brave/brave-browser/issues/60341))
+ - [Security] Fixed an issue in Leo where shared conversations could include content from attached tabs that hadn't been sent yet as reported on HackerOne by givmeinj. ([#61846](https://github.com/brave/brave-browser/issues/61846))
+ - Improved New Tab Page top sites switcher with new tooltip and streamlined options. ([#60482](https://github.com/brave/brave-browser/issues/60482))
+ - Updated main menu to combine PWA installation and shortcut creation into a single "Add to Home screen" option. ([#59791](https://github.com/brave/brave-browser/issues/59791))
+ - Fixed an issue where tracking parameters weren't removed from URLs when a site's service worker handled the navigation. ([#23742](https://github.com/brave/brave-browser/issues/23742))
+ - Fixed an issue where adding YouTube to home screen displayed a generic icon instead of the YouTube icon. ([#61595](https://github.com/brave/brave-browser/issues/61595))
+ - Fixed fullscreen exit notification to auto-hide at the top of the screen and not appear in Picture-in-Picture mode. ([#58540](https://github.com/brave/brave-browser/issues/58540) & [#60049](https://github.com/brave/brave-browser/issues/60049))
+ - Fixed crash when enabling and disabling  "Show top sites" in New Tab Page settings. ([#61652](https://github.com/brave/brave-browser/issues/61652))
+ - Fixed New Tab Page settings layout breaking after repeatedly toggling "Show Top Sites". ([#61671](https://github.com/brave/brave-browser/issues/61671))
+ - Fixed New Tab Page top sites tooltip not dismissing when New Tab Page layout settings are changed. ([#61657](https://github.com/brave/brave-browser/issues/61657))
+ - Fixed Bookmarks context menu on bottom toolbar not following dynamic colors. ([#59408](https://github.com/brave/brave-browser/issues/59408))
+ - Fixed Homepage option missing from "Settings" when Android bottom bar flag is enabled. ([#60113](https://github.com/brave/brave-browser/issues/60113))
+ - Upgraded Chromium to 159.0.8154.59. ([#62427](https://github.com/brave/brave-browser/issues/62427)) ([Changelog for 159.0.8154.59](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.108..159.0.8154.59?pretty=fuller&n=1000))
+
 ## [1.100.62](https://github.com/brave/brave-browser/releases/tag/v1.100.62)
 
  - Upgraded Chromium to 158.0.8127.108. ([#62371](https://github.com/brave/brave-browser/issues/62371)) ([Changelog for 158.0.8127.108](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.92..158.0.8127.108?pretty=fuller&n=1000))
