@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.101.66](https://github.com/brave/brave-browser/releases/tag/v1.101.66)
+
+ - Fixed an issue where third-party iframes could register Device Bound Session Credentials (DBSC) that persisted across sites which bypassed storage partitioning as reported on HackerOne by syarif07. ([#62211](https://github.com/brave/brave-browser/issues/62211))
+ - Upgraded Chromium to 159.0.8154.107. ([#62859](https://github.com/brave/brave-browser/issues/62859)) ([Changelog for 159.0.8154.107](https://chromium.googlesource.com/chromium/src/+log/159.0.8154.59..159.0.8154.107?pretty=fuller&n=1000))
+
 ## [1.101.63](https://github.com/brave/brave-browser/releases/tag/v1.101.63)
 
  - Added an "Open new tabs in" setting for Containers under brave://settings/braveContent. ([#61651](https://github.com/brave/brave-browser/issues/61651))
