@@ -1,6 +1,11 @@
 # Changelog
 
-# [1.101.63](https://github.com/brave/brave-browser/releases/tag/v1.101.63)
+## [1.101.66](https://github.com/brave/brave-browser/releases/tag/v1.101.66)
+
+ - Fixed a crash where pages failed to load or became unresponsive on certain HONOR devices. ([#60098](https://github.com/brave/brave-browser/issues/60098) & [#61880](https://github.com/brave/brave-browser/issues/61880))
+ - Upgraded Chromium to 159.0.8154.107. ([#62859](https://github.com/brave/brave-browser/issues/62859)) ([Changelog for 159.0.8154.107](https://chromium.googlesource.com/chromium/src/+log/159.0.8154.59..159.0.8154.107?pretty=fuller&n=1000))
+
+## [1.101.63](https://github.com/brave/brave-browser/releases/tag/v1.101.63)
 
  - Added customization screen to onboarding flow. ([#60341](https://github.com/brave/brave-browser/issues/60341))
  - [Security] Fixed an issue in Leo where shared conversations could include content from attached tabs that hadn't been sent yet as reported on HackerOne by givmeinj. ([#61846](https://github.com/brave/brave-browser/issues/61846))
