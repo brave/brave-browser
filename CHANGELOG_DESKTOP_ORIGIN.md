@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.101.67](https://github.com/brave/brave-browser/releases/tag/v1.101.67)
+
+ - Upgraded Chromium to 159.0.8154.113. ([#62952](https://github.com/brave/brave-browser/issues/62952)) ([Changelog for 159.0.8154.113](https://chromium.googlesource.com/chromium/src/+log/159.0.8154.107..159.0.8154.113?pretty=fuller&n=1000))
+
 ## [1.101.66](https://github.com/brave/brave-browser/releases/tag/v1.101.66)
 
  - Fixed an issue where third-party iframes could register Device Bound Session Credentials (DBSC) that persisted across sites which bypassed storage partitioning as reported on HackerOne by syarif07. ([#62211](https://github.com/brave/brave-browser/issues/62211))

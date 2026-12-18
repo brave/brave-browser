@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.101.67](https://github.com/brave/brave-browser/releases/tag/v1.101.67)
+
+ - Upgraded Chromium to 159.0.8154.113. ([#62952](https://github.com/brave/brave-browser/issues/62952)) ([Changelog for 159.0.8154.113](https://chromium.googlesource.com/chromium/src/+log/159.0.8154.107..159.0.8154.113?pretty=fuller&n=1000))
+
 ## [1.101.66](https://github.com/brave/brave-browser/releases/tag/v1.101.66)
 
  - Improved the "Sign", "Transaction", and "Connect" panels for Brave Wallet so they show the full site origin when its eTLD+1 repeats as reported on HackerOne by lvalx0. ([#62746](https://github.com/brave/brave-browser/issues/62746))
