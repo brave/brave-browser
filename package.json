@@ -18,7 +18,7 @@
   "config": {
     "projects": {
       "brave-core": {
-        "branch": "1.103.x"
+        "tag": "v1.103.51"
       }
     }
   }
