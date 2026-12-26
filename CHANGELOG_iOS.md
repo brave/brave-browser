@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.101.65](https://github.com/brave/brave-browser/releases/tag/v1.101.65)
+
+### Web3
+
+ - [Security] Added a warning in Brave Wallet when a site requests approval to manage all NFTs ("setApprovalForAll") in a collection. ([#61924](https://github.com/brave/brave-browser/issues/61924))
+ - Fixed Brave Wallet icon sizing in the URL bar for non-English locales. ([#59698](https://github.com/brave/brave-browser/issues/59698))
+
+### General
+
+ - Added "Enable Toolbar Gestures" preference to Settings. ([#62487](https://github.com/brave/brave-browser/issues/62487))
+ - Added "Picture in Picture” option to the browser menu. ([#60416](https://github.com/brave/brave-browser/issues/60416))
+ - [Security] Disabled autofill on CSP-sandboxed (opaque origin) pages as reported on HackerOne by syarif07. ([#62150](https://github.com/brave/brave-browser/issues/62150))
+ - [Security] Removed metadata for staged attached tabs when sharing Leo conversations as reported on HackerOne by givmeinj. ([#61846](https://github.com/brave/brave-browser/issues/61846))
+ - [Security] Updated shortcut links to respect Private Browsing Only mode as reported on HackerOne by syarif07. ([#60279](https://github.com/brave/brave-browser/issues/60279))
+ - [Security] Fixed navigations from Reader Mode to privileged URLs as reported on HackerOne by miauuu. ([#60256](https://github.com/brave/brave-browser/issues/60256))
+ - Updated the "Clear data" button copy in Privacy Hub. ([#61593](https://github.com/brave/brave-browser/issues/61593))
+ - Fixed importing News Feed OPML files exported from Brave Desktop on Linux. ([#60131](https://github.com/brave/brave-browser/issues/60131))
+ - Fixed saving PDFs created from blobs or createObjectURL. ([#53681](https://github.com/brave/brave-browser/issues/53681))
+ - Fixed swipe to go back not working on iPadOS 26 with Stage Manager enabled. ([#47194](https://github.com/brave/brave-browser/issues/47194))
+ - Upgraded Chromium to 159.0.8154.59. ([#62427](https://github.com/brave/brave-browser/issues/62427))([Changelog for 159.0.8154.59](https://chromium.googlesource.com/chromium/src/+log/158.0.8127.92..159.0.8154.59?pretty=fuller&n=10000))
+
 ## [1.100.61](https://github.com/brave/brave-browser/releases/tag/v1.100.61)
 
  - [Security] Sanitized Reader Mode language parameters as reported on HackerOne by miauuu. ([#60004](https://github.com/brave/brave-browser/issues/60004))
